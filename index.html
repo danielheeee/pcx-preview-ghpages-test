@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Changes Harness</title>
+  <script type="module" crossorigin src="./assets/index-eJ_Jplem.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DYJu7TUP.css">
+</head>
+<body>
+  <style>
+    /* Define the app font var (Next injects it at runtime) so portalled content
+       like modals — which escapes the Radix Theme subtree to <body> — inherits it
+       instead of the browser serif default. */
+    :root { --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    html, body { font-family: var(--font-sans); }
+    /* Reveal hover-gated affordances at rest so before/after diffs show in a static
+       live iframe (the product reveals these on hover). */
+    [class~="opacity-0"] { opacity: 1 !important; }
+  </style>
+  <div id="root"></div>
+  <!-- App modules read process.env (Next inlines it at build; Vite does not). Shim it. -->
+  <script>window.process = { env: { NODE_ENV: 'development' } };</script>
+</body>
+</html>
